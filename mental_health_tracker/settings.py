@@ -25,7 +25,7 @@ SECRET_KEY = 'django-insecure-!_*dv^r!$)590a0pq(rm%y9q_ig3o%v_hp%f^3gry=&9n4nd#3
 # SECURITY WARNING: don't run with debug turned on in production!
 DEBUG = True
 
-ALLOWED_HOSTS = ["localhost", "127.0.0.1"]
+ALLOWED_HOSTS = ["localhost", "127.0.0.1", "dzaki-abrar-mentalhealthtracker.pbp.cs.ui.ac.id"]
 
 
 # Application definition
